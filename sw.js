@@ -7,7 +7,7 @@
    network-first, so corrections and new cards reach phones on the
    next online open — nobody is stranded on a stale copy. Offline,
    the cached copy is served cache-first. */
-var CACHE_NAME = 'case-law-street-v20-2026-12-14';
+var CACHE_NAME = 'case-law-street-v21-2026-12-16';
 var CORE = [
   './index.html',
   './',
